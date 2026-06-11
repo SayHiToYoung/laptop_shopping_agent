@@ -1,0 +1,8 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "shopping_agent": "./src/laptop_shopping_agent/workflows/graph.py:graph"
+  },
+  "env": ".env"
+}
+
